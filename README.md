@@ -3,8 +3,7 @@ from jame
 
 PREREQUISITES:
 mySQL,
-PHP,
-mySQLi (using object oriented),
+PHP with mySQLi (using object oriented),
 web server
 
 
